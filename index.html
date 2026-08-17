@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Booking</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+        <div class="logo">TravelGo</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>Explore the World</h1>
+
+            <p>Book your dream vacation with the best travel packages.</p>
+
+            <a href="#booking" class="btn">Book Now</a>
+        </div>
+
+    </section>
+
+    <!-- Destinations -->
+
+    <section id="destinations" class="destinations">
+
+        <h2>Popular Destinations</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="">
+                <h3>Maldives</h3>
+                <p>Crystal clear beaches.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="">
+                <h3>Paris</h3>
+                <p>City of love.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1549693578-d683be217e58?w=600" alt="">
+                <h3>Dubai</h3>
+                <p>Luxury and adventure.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Packages -->
+
+    <section class="packages" id="packages">
+
+        <h2>Travel Packages</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Basic</h3>
+                <p>3 Days</p>
+                <h2>$299</h2>
+                <button>Choose</button>
+            </div>
+
+            <div class="card">
+                <h3>Premium</h3>
+                <p>5 Days</p>
+                <h2>$499</h2>
+                <button>Choose</button>
+            </div>
+
+            <div class="card">
+                <h3>Luxury</h3>
+                <p>7 Days</p>
+                <h2>$799</h2>
+                <button>Choose</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Booking -->
+
+    <section id="booking" class="booking">
+
+        <h2>Book Your Trip</h2>
+
+        <form id="bookingForm">
+
+            <input type="text"
+            placeholder="Full Name"
+            required>
+
+            <input type="email"
+            placeholder="Email"
+            required>
+
+            <select required>
+                <option>Select Destination</option>
+                <option>Maldives</option>
+                <option>Paris</option>
+                <option>Dubai</option>
+            </select>
+
+            <input type="date" required>
+
+            <button type="submit">
+                Book Now
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact" class="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email : travelgo@gmail.com</p>
+
+        <p>Phone : +91 9876543210</p>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 TravelGo. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
